@@ -909,6 +909,12 @@ https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
 #EXTINF:-1 tvg-id="TV42.tr@SD" group-title="Uncategorized",TV 42 (1080p)
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8
+#EXTINF:-1 tvg-id="MojTV.tr@SD" group-title="Uncategorized",Moj TV (1080p)
+https://mojhls.wns.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="KayiTV.tr@SD" group-title="Uncategorized",Kayi TV (1080p)
+https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
+#EXTINF:-1 tvg-id="ShowTV.tr@SD" group-title="-",Show TV (1080p) [Geo-blocked]
+https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fBniztkLes0lA2CD50j4iWAwX5y.jpg" group-title="SineWix - Filmler",Lucky Strike [Turkish]
 https://r5sa.5455456.xyz/file/snwaxdop/Lucky.Strike.2026.TRSUB.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bNErActDctl6cdUGw9pnjSCmyhQ.jpg" group-title="SineWix - Filmler",Soulm8te [Turkish]
