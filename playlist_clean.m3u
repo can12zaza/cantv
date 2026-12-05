@@ -703,7 +703,7 @@ https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8
 https://waw2.artiyerelmedya.net/astv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="BursaTV.tr@SD" group-title="Uncategorized",Bursa TV (720p) [Not 24/7]
 https://win1.yayin.com.tr/bursatv/bursatv/playlist.m3u8
-#EXTINF:-1 tvg-id="CayTV.tr@SD" group-title="Uncategorized",Cay TV (720p)
+#EXTINF:-1 tvg-id="CayTV.tr@SD" group-title="-",Cay TV (1080i) [Geo-blocked]
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="CekmekoyTV.tr@SD" group-title="Uncategorized",Cekmeköy TV (1080p)
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
@@ -911,6 +911,8 @@ https://mediaserver1.castpin.com/hls/kayitv/index.m3u8
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8
 #EXTINF:-1 tvg-id="ShowTurk.tr@SD" group-title="Uncategorized",Show Turk (1080p)
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8
+#EXTINF:-1 tvg-id="APara.tr@SD" group-title="Uncategorized",A Para (1080p)
+https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fBniztkLes0lA2CD50j4iWAwX5y.jpg" group-title="SineWix - Filmler",Lucky Strike [Turkish]
 https://r5sa.5455456.xyz/file/snwaxdop/Lucky.Strike.2026.TRSUB.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bNErActDctl6cdUGw9pnjSCmyhQ.jpg" group-title="SineWix - Filmler",Soulm8te [Turkish]
