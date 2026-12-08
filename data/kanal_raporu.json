@@ -46,13 +46,37 @@
       "name": "TRT 2",
       "category": "Ulusal",
       "status": "working",
-      "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+      "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196688&extension=ts&play_token=xSvgymKo8X",
       "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
       "matched_display": "TRT 2",
       "quality": 0,
       "attempts": [
         {
           "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "http-403",
+          "display": "TRT 2",
+          "quality": 0
+        },
+        {
+          "url": "https://tv-trt2.medya.trt.com.tr/master_720.m3u8",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "http-403",
+          "display": "TRT 2",
+          "quality": 0
+        },
+        {
+          "url": "https://tv-trt2.medya.trt.com.tr/master.m3u8",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "http-403",
+          "display": "TRT 2",
+          "quality": 0
+        },
+        {
+          "url": "http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=196688&extension=ts&play_token=xSvgymKo8X",
           "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
           "ok": true,
           "reason": "http-200",
@@ -870,7 +894,16 @@
       "name": "NBA TV",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/67",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "NBA TV",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "CBC SPORT",
@@ -882,7 +915,24 @@
       "name": "S SPORT",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/32058",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "S Sport",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/68",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "S Sport",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "S SPORT 2",
@@ -907,7 +957,16 @@
       "name": "SPORTS TV",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/59",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "SPORTS TV",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "SPOR SMART",
@@ -938,31 +997,188 @@
       "name": "BEIN SPORTS 1",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/84",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 1",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/89",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 1",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/77238",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 1",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/237081",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "Bein Sports 1",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS 2",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116675",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BEIN SPORTS 2",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31408",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BEIN SPORTS 2",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/87",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 2",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223132",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "Bein Sports 2",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS 3",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116676",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BEIN SPORTS 3",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31409",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BEIN SPORTS 3",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31407",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 3",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS 4",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116677",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BEIN SPORTS 4",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/81",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 4",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/353187",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 4",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223134",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "Bein Sports 4",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS 5",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/353211",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 5",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/172690",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 5",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/353212",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS 5",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223135",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "Bein Sports 5",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS MAX",
@@ -974,7 +1190,24 @@
       "name": "BEIN SPORTS MAX 2",
       "category": "Spor",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/77",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS MAX 2",
+          "quality": 0
+        },
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/78",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN SPORTS MAX 2",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN SPORTS HABER",
@@ -1350,7 +1583,16 @@
       "name": "BEIN MOVIES PREMIERE",
       "category": "Sinema",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN Movies Premiere",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN MOVIES PREMIERE 2",
@@ -1362,7 +1604,16 @@
       "name": "BEIN MOVIES TURK",
       "category": "Sinema",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "beIN Movies Turk",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BEIN MOVIES STARS",
@@ -1486,7 +1737,16 @@
       "name": "SİNEMA TV",
       "category": "Sinema",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/163",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "Sinema Tv",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "SİNEMA TV 2",
@@ -1684,7 +1944,16 @@
       "name": "BBC FIRST",
       "category": "Dizi",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/165462",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "BBC First",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "TRT BELGESEL",
@@ -1758,7 +2027,16 @@
       "name": "DISCOVERY ID",
       "category": "Belgesel",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/261",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "DISCOVERY ID",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "INVESTIGATION DISCOVERY",
@@ -2028,13 +2306,31 @@
       "name": "HABITAT TV",
       "category": "Belgesel",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/78416",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "HABITAT TV",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "TARİH TV",
       "category": "Belgesel",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/140595",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "TARİH TV",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "ÇİFTÇİ TV",
@@ -2141,7 +2437,16 @@
       "name": "CARTOONITO",
       "category": "Çocuk",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15020",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "CARTOONITO",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "BABY TV",
@@ -2247,13 +2552,31 @@
       "name": "EKOTÜRK",
       "category": "Ekonomi",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31415",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "EKO TURK",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "EKOTURK",
       "category": "Ekonomi",
       "status": "not_found",
-      "attempts": []
+      "attempts": [
+        {
+          "url": "http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31415",
+          "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
+          "ok": false,
+          "reason": "ConnectTimeout",
+          "display": "EKO TURK",
+          "quality": 0
+        }
+      ]
     },
     {
       "name": "TLC",
