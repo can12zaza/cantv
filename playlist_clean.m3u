@@ -667,6 +667,322 @@ https://saran-live.ercdn.net/babytv/index.m3u8
 https://saran-live.ercdn.net/disneyjunior/index.m3u8
 #EXTINF:-1 tvg-id="KralPopTV.tr@SD" tvg-logo="https://i.imgur.com/ch365lh.png" group-title="Music",KRAL Pop TV
 https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8
+#EXTINF:-1 group-title="Spor",beIN SPORTS 1 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/84
+#EXTINF:-1 group-title="Uncategorized",beIN PLUS 1 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337958
+#EXTINF:-1 group-title="Uncategorized",beIN PLUS 2 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337959
+#EXTINF:-1 group-title="Uncategorized",Bein Xtra
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/256065
+#EXTINF:-1 group-title="Spor",BEIN SPORTS 2 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116675
+#EXTINF:-1 group-title="Spor",BEIN SPORTS 3 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116676
+#EXTINF:-1 group-title="Spor",BEIN SPORTS 4 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/116677
+#EXTINF:-1 group-title="Spor",beIN SPORTS 5 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/353211
+#EXTINF:-1 group-title="Spor",beIN SPORTS MAX 1 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/79
+#EXTINF:-1 group-title="Spor",beIN SPORTS MAX 2 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/77
+#EXTINF:-1 group-title="Uncategorized",ASPOR 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/61
+#EXTINF:-1 group-title="Spor",EKOL SPORTS
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/314140
+#EXTINF:-1 group-title="Spor",S Sport 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/32058
+#EXTINF:-1 group-title="Uncategorized",SIFIR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/316094
+#EXTINF:-1 group-title="Uncategorized",FBTV 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/57
+#EXTINF:-1 group-title="Uncategorized",NBA TV 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/67
+#EXTINF:-1 group-title="Sports",SPORTS TV 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/59
+#EXTINF:-1 group-title="Uncategorized",TYT TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/316447
+#EXTINF:-1 group-title="Uncategorized",A2 TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/9
+#EXTINF:-1 group-title="Uncategorized",360 TV 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/16
+#EXTINF:-1 group-title="Uncategorized",FLASH TV 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/99597
+#EXTINF:-1 group-title="Uncategorized",BeIN H&E
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/337662
+#EXTINF:-1 group-title="Uncategorized",BI TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/314376
+#EXTINF:-1 group-title="Uncategorized",TRT GENCTV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/346536
+#EXTINF:-1 group-title="Uncategorized",CNN TURK 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/149
+#EXTINF:-1 group-title="Haber",NTV HABER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/151
+#EXTINF:-1 group-title="Uncategorized",KOZA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/594734
+#EXTINF:-1 group-title="Uncategorized",TVNET 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54676
+#EXTINF:-1 group-title="Uncategorized",APARA 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50841
+#EXTINF:-1 group-title="Uncategorized",Sinema Tv 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/163
+#EXTINF:-1 group-title="Komedi",Sinema Tv Komedi
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/168
+#EXTINF:-1 group-title="Aksiyon",Sinema Tv Aksiyon
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/167
+#EXTINF:-1 group-title="Aksiyon",Sinema Tv Aksiyon 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/103142
+#EXTINF:-1 group-title="Aile",Sinema Tv Aile
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/166
+#EXTINF:-1 group-title="Aile",Sinema Tv Aile 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/103141
+#EXTINF:-1 group-title="Yerli",Sinema Tv Yerli
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/165
+#EXTINF:-1 group-title="Yerli",Sinema Tv Yerli 2
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/232360
+#EXTINF:-1 group-title="Uncategorized",Sinema Tv 1001
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/164
+#EXTINF:-1 group-title="Uncategorized",Sinema Tv 1002
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/103140
+#EXTINF:-1 group-title="Uncategorized",MOVIESMART TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/64828
+#EXTINF:-1 group-title="Uncategorized",Filmbox 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/66460
+#EXTINF:-1 group-title="Uncategorized",beIN Movies Premiere 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225
+#EXTINF:-1 group-title="Uncategorized",beIN Movies Turk 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/223
+#EXTINF:-1 group-title="Belgesel",UNIVERSAL BELGESEL
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/97172
+#EXTINF:-1 group-title="Uncategorized",UNIVERSAL DISCOVERY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/253585
+#EXTINF:-1 group-title="Uncategorized",NATIONAL GEOGRAPHIC 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/286
+#EXTINF:-1 group-title="Uncategorized",HABITAT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/78416
+#EXTINF:-1 group-title="Uncategorized",DISCOVERY ID
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/261
+#EXTINF:-1 group-title="Uncategorized",TARİH TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/140595
+#EXTINF:-1 group-title="Uncategorized",DA Vinci
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/253
+#EXTINF:-1 group-title="Uncategorized",VIASAT EXPLORER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234449
+#EXTINF:-1 group-title="Uncategorized",BBC First
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/165462
+#EXTINF:-1 group-title="Cocuk",UNIVERSAL COCUK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222340
+#EXTINF:-1 group-title="Uncategorized",UNIVERSAL DISNEY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/64153
+#EXTINF:-1 group-title="Uncategorized",MINIBOX BOOBA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/360290
+#EXTINF:-1 group-title="Uncategorized",MINIBOX PEMBE PANTER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/49046
+#EXTINF:-1 group-title="Uncategorized",MINIBOX REDKIT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/63262
+#EXTINF:-1 group-title="Uncategorized",MINIBOX SIRINLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60729
+#EXTINF:-1 group-title="Uncategorized",MINIBOX ASLAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249397
+#EXTINF:-1 group-title="Uncategorized",MINIBOX BIZ IKIMIZ
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249396
+#EXTINF:-1 group-title="Uncategorized",MINIBOX BULMACA KULESI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249395
+#EXTINF:-1 group-title="Uncategorized",MINIBOX CILLE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249394
+#EXTINF:-1 group-title="Uncategorized",MINIBOX DORU
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249393
+#EXTINF:-1 group-title="Uncategorized",MINIBOX EGE ILE GAGA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249392
+#EXTINF:-1 group-title="Uncategorized",MINIBOX ELIFIN DUSLERI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249391
+#EXTINF:-1 group-title="Uncategorized",MINIBOX ELIF VE ARKADASLARI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249390
+#EXTINF:-1 group-title="Uncategorized",MINIBOX EMIRAY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249389
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KUCUK HAZERFAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249388
+#EXTINF:-1 group-title="Uncategorized",MINIBOX IBI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249387
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KAPTAN PENGU
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249386
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KARE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249385
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KOSTEBEKGILLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249384
+#EXTINF:-1 group-title="Uncategorized",MINIBOX LEYLEK KARDES
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249383
+#EXTINF:-1 group-title="Uncategorized",MINIBOX MAYSA VE BULUT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249382
+#EXTINF:-1 group-title="Uncategorized",MINIBOX MUTLU OYUNCAKLAR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249381
+#EXTINF:-1 group-title="Uncategorized",MINIBOX NASREDDIN HOCA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249380
+#EXTINF:-1 group-title="Uncategorized",MINIBOX PIRIL
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249379
+#EXTINF:-1 group-title="Uncategorized",MINIBOX TAVSAN MOMO
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249378
+#EXTINF:-1 group-title="Uncategorized",MINIBOX YADE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/249377
+#EXTINF:-1 group-title="Uncategorized",MINIBOX TOM AND JERRY
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54875
+#EXTINF:-1 group-title="Uncategorized",MINIBOX RAFADAN TAYFA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10444
+#EXTINF:-1 group-title="Uncategorized",MINIBOX PEPE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10443
+#EXTINF:-1 group-title="Uncategorized",MINIBOX SEVIMLI DOSTLAR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10445
+#EXTINF:-1 group-title="Uncategorized",MINIBOX NILOYA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10442
+#EXTINF:-1 group-title="Uncategorized",MINIBOX MASHA ILE KOCA AYI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10441
+#EXTINF:-1 group-title="Uncategorized",MINIBOX LIMON ILE ZEYTIN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10440
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KUZUCUK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10439
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KUKULI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10438
+#EXTINF:-1 group-title="Uncategorized",MINIBOX PIJAMASKELILER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/20026
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KRAL SAKIR
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10437
+#EXTINF:-1 group-title="Uncategorized",MINIBOX CANIM KARDESIM
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10436
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KELOGLAN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/10435
+#EXTINF:-1 group-title="Uncategorized",MINIBOX BARBIE
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60115
+#EXTINF:-1 group-title="Uncategorized",MINIBOX GRIZY VE LEMINGLER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60116
+#EXTINF:-1 group-title="Uncategorized",MINIBOX KONUSAN TOM
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/60117
+#EXTINF:-1 group-title="Uncategorized",CARTOONITO
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15020
+#EXTINF:-1 group-title="Uncategorized",COCUK SMART
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/38394
+#EXTINF:-1 group-title="Uncategorized",NICKTOONS
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234450
+#EXTINF:-1 group-title="Cocuk",TRT Diyanet Cocuk
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/244105
+#EXTINF:-1 group-title="Uncategorized",DUCK TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/234451
+#EXTINF:-1 group-title="Uncategorized",DAMAR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/41839
+#EXTINF:-1 group-title="Uncategorized",Universal Roman TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/23976
+#EXTINF:-1 group-title="Uncategorized",UNIVERSAL TURK POP MÜZİK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/19986
+#EXTINF:-1 group-title="Uncategorized",Universal Sezen Aksu
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/102753
+#EXTINF:-1 group-title="Uncategorized",Universal Muslum Gurses
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/225751
+#EXTINF:-1 group-title="Uncategorized",KRALPOP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/15012
+#EXTINF:-1 group-title="Uncategorized",POWER TURK 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/317
+#EXTINF:-1 group-title="Uncategorized",NR1 TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/314
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK 90s
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222521
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK POP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222520
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK HALK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222519
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK JAZZ
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222518
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK KLASIK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222517
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK OZGUN
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222516
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK RAP
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222515
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK ROCK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222514
+#EXTINF:-1 group-title="Uncategorized",HIT MUZIK SANAT
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222513
+#EXTINF:-1 group-title="Uncategorized",REHBER
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/103451
+#EXTINF:-1 group-title="Uncategorized",Lalegul
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/54675
+#EXTINF:-1 group-title="Uncategorized",BURSA LINE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/264445
+#EXTINF:-1 group-title="İBB",IBB TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222390
+#EXTINF:-1 group-title="Uncategorized",ARTI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/123
+#EXTINF:-1 group-title="Uncategorized",ASTV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51070
+#EXTINF:-1 group-title="Uncategorized",TV 52
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222397
+#EXTINF:-1 group-title="Uncategorized",KAY TV KAYSERI
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222395
+#EXTINF:-1 group-title="Uncategorized",GUNEY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222393
+#EXTINF:-1 group-title="Uncategorized",GURBET24 TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222392
+#EXTINF:-1 group-title="Uncategorized",FORTUNA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222391
+#EXTINF:-1 group-title="Uncategorized",VANGOLU TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222387
+#EXTINF:-1 group-title="Uncategorized",URFANATIK TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222386
+#EXTINF:-1 group-title="Uncategorized",MERSIN ICEL TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222383
+#EXTINF:-1 group-title="Uncategorized",GAZIANTEP OLAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222382
+#EXTINF:-1 group-title="Uncategorized",Anadolu Dernek
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/62999
+#EXTINF:-1 group-title="Uncategorized",SANCAK TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/63251
+#EXTINF:-1 group-title="Uncategorized",BLT TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51072
+#EXTINF:-1 group-title="Uncategorized",BR TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51073
+#EXTINF:-1 group-title="Uncategorized",CAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50959
+#EXTINF:-1 group-title="Uncategorized",DEHA TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51075
+#EXTINF:-1 group-title="Uncategorized",DENIZPOSTASI TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51076
+#EXTINF:-1 group-title="Uncategorized",DIM TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51077
+#EXTINF:-1 group-title="Uncategorized",EGE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50984
+#EXTINF:-1 group-title="Uncategorized",EKO TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31415
+#EXTINF:-1 group-title="Uncategorized",ERT SAH TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51079
+#EXTINF:-1 group-title="Uncategorized",FRT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51080
+#EXTINF:-1 group-title="Uncategorized",GRT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51082
+#EXTINF:-1 group-title="Uncategorized",ILKE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51083
+#EXTINF:-1 group-title="Uncategorized",38 KENT TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51092
+#EXTINF:-1 group-title="Uncategorized",KANAL ANTALYA
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222388
+#EXTINF:-1 group-title="Uncategorized",KANAL 33
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222376
+#EXTINF:-1 group-title="Uncategorized",KANAL Z
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51089
+#EXTINF:-1 group-title="Uncategorized",KIBRIS GENC TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50952
+#EXTINF:-1 group-title="Uncategorized",LIFE TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51093
+#EXTINF:-1 group-title="Uncategorized",OLAY TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51081
+#EXTINF:-1 group-title="Uncategorized",SAT 7 TURK
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51097
+#EXTINF:-1 group-title="Uncategorized",SHOWMAX 
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/31363
+#EXTINF:-1 group-title="Uncategorized",RUMELİ TV
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/50999
+#EXTINF:-1 group-title="Uncategorized",TV 6
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/222385
+#EXTINF:-1 group-title="Uncategorized",VIZYON 58
+http://190502.tomtv.eu:80/GokmenS947/5rr53m3b8c/51102
 #EXTINF:-1 tvg-id="4UTV.tr@SD" group-title="Uncategorized",4U TV (720p)
 https://hls.4utv.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="AfroturkTV.tr@SD" group-title="Uncategorized",Afroturk TV (1080p)
@@ -919,6 +1235,8 @@ https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/t
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/dmaxhd.m3u8
 #EXTINF:-1 tvg-id="ANews.tr@SD" group-title="News",A News (1080p)
 https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
+#EXTINF:-1 tvg-id="AgroTV.tr@SD" group-title="Uncategorized",Agro TV (1080p)
+https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/fBniztkLes0lA2CD50j4iWAwX5y.jpg" group-title="SineWix - Filmler",Lucky Strike [Turkish]
 https://r5sa.5455456.xyz/file/snwaxdop/Lucky.Strike.2026.TRSUB.mkv
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w500/bNErActDctl6cdUGw9pnjSCmyhQ.jpg" group-title="SineWix - Filmler",Soulm8te [Turkish]
