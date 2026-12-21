@@ -1,7 +1,7 @@
 {
   "total_channels": 190,
-  "matched": 101,
-  "not_found": 89,
+  "matched": 100,
+  "not_found": 90,
   "source_errors": [],
   "channels": [
     {
@@ -2017,17 +2017,13 @@
     {
       "name": "DISCOVERY",
       "category": "Belgesel",
-      "status": "working",
-      "url": "http://79.76.38.21/yt/discovery.m3u8",
-      "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
-      "matched_display": "Discovery",
-      "quality": 0,
+      "status": "not_found",
       "attempts": [
         {
           "url": "http://79.76.38.21/yt/discovery.m3u8",
           "source": "https://raw.githubusercontent.com/batuhansabri55/AkcagozTV_Film/refs/heads/main/FilmDizi.m3u",
-          "ok": true,
-          "reason": "http-200",
+          "ok": false,
+          "reason": "ConnectTimeout",
           "display": "Discovery",
           "quality": 0
         }
